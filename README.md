@@ -1,6 +1,8 @@
-# toutiao-content-operator
+# toutiao-content-operator v1.1.0
 
 > 头条号运营全链路自动化：去AI味→内容生成→数据复盘→自动调频
+
+> 更新：1.1.0 修复路径穿越安全漏洞（日期参数校验、路径规范化）
 
 ## 快速开始
 

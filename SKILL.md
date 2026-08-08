@@ -1,7 +1,7 @@
 ---
 name: toutiao-content-operator
 description: toutiao-content-operator - 去AI味检测、八模块数据复盘、自动调频决策
-version: 1.0.0
+version: 1.1.0
 author: seaowe
 category: productivity
 tags:
