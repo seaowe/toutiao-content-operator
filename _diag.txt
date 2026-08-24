@@ -1,0 +1,4 @@
+﻿EDGE_RUNNING: yes, count=11
+REMOTE_DEBUG: no (no edge process carries the flag)
+PORT_922x: found
+TCP    127.0.0.1:19228        0.0.0.0:0              LISTENING       2888

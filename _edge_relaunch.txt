@@ -1,0 +1,4 @@
+﻿KILLED: yes
+SINGLETONLOCK: not present
+RELAUNCH: with explicit user-data-dir + allow-origins
+MAIN_PID: 9980

@@ -1,0 +1,2 @@
+﻿MAIN_EDGE_PID: 2312
+LISTENING_PORTS: none for main pid

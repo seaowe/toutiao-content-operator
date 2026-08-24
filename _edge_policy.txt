@@ -1,0 +1,4 @@
+﻿KEY_MISSING: HKLM:\SOFTWARE\Policies\Microsoft\Edge
+KEY_MISSING: HKCU:\SOFTWARE\Policies\Microsoft\Edge
+KEY_MISSING: HKLM:\SOFTWARE\Policies\Google\Chrome
+KEY_MISSING: HKLM:\SOFTWARE\Microsoft\Edge\PolicyTypeDefs

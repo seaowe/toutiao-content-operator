@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# WorkBuddy internal
+.workbuddy/binaries/
+.workbuddy/plugins/
+.workbuddy/skills/
+.workbuddy/cache/
+.dsh/
+
+# Build artifacts
+dist/
+build/
+out/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large media files
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.mp4
+*.mp3
+*.mov
+*.avi
+
+# Archive screenshots
+_archive/screenshots/
+_archive/legacy_outputs/
+
+# Temp / logs
+*.log
+tmp/
+temp/
+*~
+
+# Data dumps
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.*

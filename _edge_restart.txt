@@ -1,0 +1,4 @@
+﻿KILLED_EDGE: yes
+RESTART: launched with --remote-debugging-port=9223
+EDGE_PROCS_AFTER: 13
+REMOTE_DEBUG_AFTER: yes

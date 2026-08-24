@@ -1,0 +1,112 @@
+[
+  {
+    "series": "IP角色",
+    "title": "农夫爸爸的日常，天没亮就在棚里忙活",
+    "paragraphs": [
+      "团团的饮食最近被游客喂偏了，纠正了一下。",
+      "农夫爸爸天没亮就在棚里忙活。\"菜等人，不能人等菜。\"",
+      "在国鸿生态园，土地给一家人的东西，比课本更真。",
+      "小满现在比大人还懂菜地，这是土地教给她的；团团最近又胖了，估计是游客喂太多，得管管了，不然兔子要超标。",
+      "这些画面拍不腻，孩子们的笑声比什么广告都管用；在国鸿，土地教会一家人的，比课本多，也比说教真。",
+      "这周末有空，你会带娃来农场走走吗？"
+    ],
+    "slot": 8,
+    "weekday": "周五",
+    "season": "夏",
+    "isWeekend": false,
+    "seriesKey": "ip",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\Claw\\scripts\\weitoutiao_images\\ip_3.jpg",
+    "deai_score": 0.85,
+    "deai_passed": true,
+    "date": "2026-08-21",
+    "generated_at": "2026-08-21T01:48:31.441Z"
+  },
+  {
+    "series": "价格监测",
+    "title": "刚刚，鸡蛋价格又动了，这回是涨是跌？",
+    "paragraphs": [
+      "一周内菜价动了几个点，跟你说几个最关键的。",
+      "散养土鸡蛋和饲料蛋的价差——今天这个数值得聊聊。",
+      "真正的散养蛋产量低、成本高，价格差一倍以上是正常的。关键看蛋黄。",
+      "价格起起落落正常，关键是来源稳不稳、品质实不实；国鸿定价跟着成本走，不跟风乱涨，老顾客心里有数。",
+      "想买得值，认准直供渠道，中间少一层就省一笔；同样的钱，早市比晚市新鲜，赶在露水干前买最划算。",
+      "你家平时是怎么挑的？评论区聊聊。"
+    ],
+    "slot": 10,
+    "weekday": "周五",
+    "season": "夏",
+    "isWeekend": false,
+    "seriesKey": "price",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\Claw\\scripts\\weitoutiao_images\\price_2.jpg",
+    "deai_score": 0.86,
+    "deai_passed": true,
+    "date": "2026-08-21",
+    "generated_at": "2026-08-21T01:48:31.441Z"
+  },
+  {
+    "series": "农场科普",
+    "title": "农业冷知识，为什么我们的蜜蜂授粉，同行学不来",
+    "paragraphs": [
+      "同行不愿公开的那几个数字，今天交个底。",
+      "大棚里放蜂箱，熊蜂给番茄、草莓授粉，果子更周正、空籽少。",
+      "自然授粉的果，形状和口感都更稳。",
+      "我们敢让孩子直接摘了洗了吃，底气就在这套标准里；少打药、多物理防虫，叶子干净，家长才敢让孩子动手。",
+      "城里人以为种地就是撒种等收，其实工序比工厂还细；从育苗到采收，每一步都有记录，出错能一追到底。",
+      "评论区扣个1，想看哪道时令菜谱，下期就出？"
+    ],
+    "slot": 12,
+    "weekday": "周五",
+    "season": "夏",
+    "isWeekend": false,
+    "seriesKey": "farm",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\Claw\\scripts\\weitoutiao_images\\farm_1.jpg",
+    "deai_score": 0.94,
+    "deai_passed": true,
+    "date": "2026-08-21",
+    "generated_at": "2026-08-21T01:48:31.442Z"
+  },
+  {
+    "series": "亲子体验",
+    "title": "亲子干货，在树荫下，孩子学会了植物拓印",
+    "paragraphs": [
+      "上周末带娃来，挖到一窝红薯，比玩具更让他上头。",
+      "把叶子的纹路敲进布里，带回家当独一无二的纪念。",
+      "我们国鸿生态园把植物拓印做成固定体验，家长只管陪玩。",
+      "玩完能带走自己摘的草莓或挖的红薯，孩子回家抢着吃，省了半天哄饭；一次体验二三十块，比游乐园划算还长见识。",
+      "园区有遮阳棚也有饮水点，夏天也不怕晒，老人陪着照样轻松；玩完还能带走自己摘的菜，孩子回家抢着吃。",
+      "关注我，明天你想先聊哪种食材？"
+    ],
+    "slot": 15,
+    "weekday": "周五",
+    "season": "夏",
+    "isWeekend": false,
+    "seriesKey": "kids",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\Claw\\scripts\\weitoutiao_images\\kids_1.jpg",
+    "deai_score": 0.85,
+    "deai_passed": true,
+    "date": "2026-08-21",
+    "generated_at": "2026-08-21T01:48:31.442Z"
+  },
+  {
+    "series": "价格监测",
+    "title": "最新数据，淡水鱼价格又动了，这回是涨是跌？",
+    "paragraphs": [
+      "一周内菜价动了几个点，跟你说几个最关键的。",
+      "草鱼/鲢鱼塘边批发价——今天这个数值得聊聊。",
+      "活水养殖的成本摆在那，死水塘的鱼便宜但口感两码事。",
+      "国鸿定价跟着成本走，不跟风乱涨，老顾客心里有数；直供砍掉中间转手，价格透明，扫码还能看产地。",
+      "别光看标价，算上损耗和口感，好货反而更省；想买得值，认准直供渠道，中间少一层就省一笔，还更新鲜。",
+      "这周末有空，你会带娃来农场走走吗？"
+    ],
+    "slot": 20,
+    "weekday": "周五",
+    "season": "夏",
+    "isWeekend": false,
+    "seriesKey": "price",
+    "image": "C:\\Users\\Administrator\\WorkBuddy\\Claw\\scripts\\weitoutiao_images\\price_3.jpg",
+    "deai_score": 0.86,
+    "deai_passed": true,
+    "date": "2026-08-21",
+    "generated_at": "2026-08-21T01:48:31.442Z"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "tier": "5微+1文",
+  "mode": "SUPPRESSION_RECOVERY_RAMP",
+  "days_under_tier": 2,
+  "lastDecision": "HOLD（抑制期爬坡·不放大）",
+  "suppression_recovery": {
+    "baseline_pre_suppression_avg_impr": 841,
+    "current_avg_impr": 105,
+    "recovery_pct": 12.5,
+    "ramp_up": "连续2天篇均≥400→8档；连续2天≥600→10档",
+    "ramp_down": "任一天<50 或 spam标记/信用分下滑→立即回3档[8,9,12]",
+    "review": "每日15:00复盘按干净样本重估，禁止抑制期跨档跳升"
+  },
+  "updated_at": "2026-08-18T08:15:00.000Z",
+  "note": "【2026-08-18 全权责任人同步】freq_state 自 08-01 起过期（停在3微+1文 HOLD），与 publish_schedule.json 实际的5微+1文 SUPPRESSION_RECOVERY_RAMP 严重不同步。已对齐：当前为08-13机器批量倾泻触发的平台分发抑制恢复期，篇均展现841→15→47→105，仅恢复12.5%；放量会放大机器发布特征给抑制续期，故 HOLD 不放大。状态机更新为本档位，供 adjust_frequency.mjs 正确读取。"
+}

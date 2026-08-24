@@ -1,0 +1,32 @@
+{
+  "account": {
+    "name": "国鸿生态园",
+    "platform": "头条号",
+    "category": "三农/本地生活",
+    "tone": "务实亲民、专业可信、有温度",
+    "target_audience": "南昌及周边城市中高端家庭消费者",
+    "brand_keywords": ["国鸿", "有机", "生态园", "南昌", "蒋巷", "蒋巷西大道298号"]
+  },
+  "execution": {
+    "log_dir": "outputs/logs/automation",
+    "hotspot_dir": "scripts/hotspots",
+    "analytics_dir": "outputs/analytics",
+    "seed_comments_dir": "outputs/评论草稿"
+  },
+  "content": {
+    "quality_gate": {
+      "min_originality": 0.70,
+      "check_ai_taste": true,
+      "check_compliance": true
+    }
+  },
+  "publish": {
+    "schedule_path": "scripts/publish_schedule.json",
+    "window": {"start": 7, "end": 23},
+    "min_interval_min": 30
+  },
+  "review": {
+    "time": "15:00",
+    "snapshot_dir": "outputs/analytics"
+  }
+}

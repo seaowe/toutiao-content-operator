@@ -1,0 +1,72 @@
+{
+  "account": {
+    "name": "国鸿生态园",
+    "platform": "头条号",
+    "category": "三农/本地生活",
+    "tone": "务实亲民、专业可信、有温度",
+    "target_audience": "南昌及周边城市中高端家庭消费者",
+    "brand_keywords": ["国鸿", "有机", "生态园", "南昌", "蒋巷", "蒋巷西大道298号"]
+  },
+  "production": {
+    "start_time": "06:00",
+    "publish_window": {"start": 7, "end": 23},
+    "publish_interval_min": 30,
+    "publish_slots": ["00", "30"],
+    "daily_targets": {
+      "articles": {"min": 2, "max": 4},
+      "weitoutiao": {"min": 12, "max": 18}
+    }
+  },
+  "quality_review": {
+    "dimensions": [
+      {"id": "compliance", "name": "合规性", "checks": ["医疗断言", "绝对化用语", "引流违规", "时政敏感"]},
+      {"id": "word_count", "name": "字数限制", "checks": ["标题字数", "正文字数上限"]},
+      {"id": "golden_words", "name": "黄金字数", "checks": ["微头条核心段80-200字", "文章首屏信息密度"]},
+      {"id": "interaction", "name": "互动引导", "checks": ["提问", "投票", "关注呼吁", "争议点"]},
+      {"id": "dedup", "name": "去重审查", "checks": ["近30天已发布内容"]}
+    ],
+    "min_originality": 0.70,
+    "weitoutiao_words": {"min": 80, "max": 500},
+    "article_words": {"min": 600, "max": 1500},
+    "golden_word_range": {"min": 200, "max": 800},
+    "require_interaction": true
+  },
+  "review": {
+    "daily_review_time": "15:00",
+    "data_sources": ["daily_snapshot", "published_slots", "analytics"],
+    "modules": ["traffic", "good_content", "bad_content", "root_cause", "revenue", "optimization", "frequency", "goal"],
+    "quality_red_lines": [
+      "诊断不到根因=不及格",
+      "缺失好/差内容对比=不及格",
+      "缺失内容优化动作=不及格",
+      "缺失频次调整决策=不及格",
+      "不产出可执行增收方法=不及格"
+    ]
+  },
+  "alert": {
+    "consecutive_decline_days": 3,
+    "trigger_deep_analysis": true,
+    "check_metrics": ["revenue", "impressions"],
+    "deep_dive_mode": {
+      "narrow_topics": true,
+      "strengthen_hooks": true,
+      "reduce_volume": true,
+      "quality_first": true
+    }
+  },
+  "queue": {
+    "dir": "outputs/queue",
+    "format": "YYYY-MM-DD.json",
+    "status_types": ["pending", "published", "rejected"],
+    "max_age_hours": 24
+  },
+  "tencent_docs": {
+    "ledger_file": "国鸿头条号运营台账",
+    "monthly_sheet_prefix": "",
+    "sync_time": "23:30"
+  },
+  "models": {
+    "primary": "HY3",
+    "fallback": ["agnes-2.0-flash", "sensenova-6.7-flash-lite"]
+  }
+}
